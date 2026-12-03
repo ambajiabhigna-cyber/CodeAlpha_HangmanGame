@@ -69,4 +69,4 @@ while wrong_guesses < max_guesses:
 # Check whether the player lost
 if wrong_guesses == max_guesses:
     print("\nGame Over!")
-    print("The correct word was:", secret_word)
+    print("The correct word was:", secret_word) 
